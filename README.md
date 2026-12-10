@@ -26,6 +26,7 @@ I'm always open to new opportunities and connections. If you're looking for coll
 **DevOps & Observability**
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubbbernetes](https://img.shields.io/badge/-Kubernetes-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Azure Pipelines](https://img.shields.io/badge/-Azure_Pipelines-0078D7?style=for-the-badge&logo=azurepipelines&logoColor=white)
 ![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
